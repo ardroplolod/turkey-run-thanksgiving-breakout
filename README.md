@@ -1,6 +1,10 @@
 # TURKEY RUN: THANKSGIVING BREAKOUT
 
-A dense, arcade-HUD turkey escape game built for the **Make.fun Turkey Escape Game** bounty.
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/ardroplolod/turkey-run-thanksgiving-breakout/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/ardroplolod/turkey-run-thanksgiving-breakout/reward.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+A dense, arcade-HUD turkey escape game built for the [Make.fun Turkey Escape Game](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) bounty.
 
 ## Features
 - **Full-Screen Arcade Telemetry HUD**: Inspired by flight-simulator instrumentation re-themed in warm Thanksgiving harvest colors (espresso brown, burnt orange, burnished gold, cream, crimson).
